@@ -45,7 +45,7 @@ export default function Footer() {
           <ul className="space-y-2.5 text-[13px] text-mute">
             <li>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/underated.ng?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-red transition-colors"

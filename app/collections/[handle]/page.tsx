@@ -11,7 +11,6 @@ export function generateStaticParams() {
     { handle: "tees" },
     { handle: "jerseys" },
     { handle: "longsleeves" },
-    { handle: "hoodies" },
   ];
 }
 

@@ -28,7 +28,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-timeless-blue",
     handle: "underated-timeless-blue",
     title: "Timeless Tee (Blue)",
-    price_ngn: 48000,
+    price_ngn: 15000,
     details:
       "Mineral wash indigo blue heavyweight 240 GSM cotton tee featuring signature airbrushed woman profile stipple graphic on chest and lower UNDERATED branding. Boxy streetwear drape.",
     images: ["/products/timeless-blue.webp"],
@@ -39,7 +39,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-armed",
     handle: "underated-armed",
     title: "Armed Camo Tee",
-    price_ngn: 45000,
+    price_ngn: 15000,
     details:
       "Heavyweight 240 GSM combed cotton tee in jet black featuring military woodland camouflage UNDERATED lettering across chest. Relaxed boxy streetwear fit as seen in the lookbook.",
     images: ["/products/armed-camo.webp", "/slide-7.webp"],
@@ -50,7 +50,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-dangerous",
     handle: "underated-dangerous",
     title: "Dangerous Pink Camo Tee",
-    price_ngn: 45000,
+    price_ngn: 15000,
     details:
       "Optic white heavyweight combed cotton tee with razor-sharp pink camo UNDERATED chest insignia. Signature boxy silhouette with reinforced ribbed collar as seen in the lookbook.",
     images: ["/products/dangerous-pink-camo.webp", "/slide-8.webp"],
@@ -61,7 +61,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-state",
     handle: "underated-state",
     title: "Underated State Tee",
-    price_ngn: 45000,
+    price_ngn: 10000,
     details:
       "Jet black heavyweight 240 GSM cotton tee featuring distressed industrial block stencil UNDERATED lettering across chest. Clean essential streetwear staple.",
     images: ["/products/state-logo.webp"],
@@ -72,7 +72,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-highway-piece",
     handle: "underated-highway-piece",
     title: "Highway Piece Tee",
-    price_ngn: 48000,
+    price_ngn: 15000,
     details:
       "Heavyweight boxy cotton tee featuring monumental architectural stipple artwork of the iconic Lekki-Ikoyi cable bridge with right sleeve RATED signature hit.",
     images: ["/products/highway-piece.webp"],
@@ -83,7 +83,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-street-swag",
     handle: "underated-street-swag",
     title: "Street Swag Jersey",
-    price_ngn: 55000,
+    price_ngn: 25000,
     details:
       "Sublimated technical mesh football jersey with knit polo collar, V-neck insert, URD badge, Lagos NG insignia, and FLY ASF / SWAG sleeve graphics.",
     images: ["/products/street-swag.webp"],
@@ -94,7 +94,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-cuffs",
     handle: "underated-cuffs",
     title: "Underated Cuffs Longsleeve",
-    price_ngn: 52000,
+    price_ngn: 20000,
     details:
       "Layered double-sleeve tee featuring heavy black tee body with gothic tribal UNDERATED chrome chest logo and contrast white long sleeves with full sleeve tribal graphics.",
     images: ["/products/cuffs-longsleeve.webp"],
@@ -105,7 +105,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "underated-timeless-black",
     handle: "underated-timeless-black",
     title: "Timeless Tee (Black)",
-    price_ngn: 48000,
+    price_ngn: 15000,
     details:
       "Vintage washed charcoal black 240 GSM heavy combed cotton tee. Subtle acid wash patina with iconic airbrushed profile stipple graphics.",
     images: ["/products/timeless-black.webp"],
@@ -116,23 +116,12 @@ export const DEFAULT_PRODUCTS: Product[] = [
     id: "comic-burst-tee",
     handle: "comic-burst-tee",
     title: "Comic Burst Graphic Tee",
-    price_ngn: 48000,
+    price_ngn: 12000,
     details:
       "Heavyweight 250 GSM premium cotton tee featuring high-density explosive comic UNDERATED graphics on chest. Drop shoulder oversized streetwear fit with reinforced ribbed collar.",
     images: ["/slide-6.webp"],
     sizes: { XS: 5, S: 5, M: 5, L: 5, XL: 5, XXL: 0 },
     collection: "tees",
-  },
-  {
-    id: "acid-wash-hoodie",
-    handle: "acid-wash-hoodie",
-    title: "Acid Wash Hoodie",
-    price_ngn: 78000,
-    details:
-      "450 GSM French terry cotton with custom vintage acid wash treatment. Double-lined hood without drawstrings, dropped shoulders, relaxed boxy drape.",
-    images: ["/hoodie-black.jpg"],
-    sizes: { XS: 5, S: 5, M: 5, L: 5, XL: 5, XXL: 0 },
-    collection: "hoodies",
   },
 ];
 

@@ -10,7 +10,6 @@ const CATEGORIES = [
   { label: "TEES", handle: "tees" },
   { label: "JERSEYS", handle: "jerseys" },
   { label: "LONGSLEEVES", handle: "longsleeves" },
-  { label: "HOODIES", handle: "hoodies" },
 ];
 
 export default function ShopView({

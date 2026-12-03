@@ -6,4 +6,5 @@ node_modules
 .chrome-debug
 dist
 temp-taste
+tsconfig.tsbuildinfo
 
