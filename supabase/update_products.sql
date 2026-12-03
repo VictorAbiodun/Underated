@@ -15,7 +15,6 @@ on conflict (handle) do update set
   images = excluded.images;
 
 -- Update images for existing products
-update products set images = array['/hoodie-black.jpg'] where handle = 'acid-wash-hoodie';
 update products set images = array['/graphic-tee.jpg'] where handle = 'core-logo-tee';
 
 -- Add editorial image for homepage hero
