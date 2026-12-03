@@ -14,7 +14,4 @@ alter table products enable row level security;
 alter table editorial enable row level security;
 create policy "public read products" on products for select using (true);
 create policy "public read editorial" on editorial for select using (true);
-insert into products (handle,title,price_ngn,details,collection) values
- ('core-logo-tee','Core Logo Tee',45000,'Heavyweight cotton, oversized fit.','new'),
- ('cargo-pants','Cargo Pants',65000,'Relaxed cargo cut, six pockets.','new');
 -- Upload images to a public Storage bucket, then put the public URLs into products.images and editorial.url
